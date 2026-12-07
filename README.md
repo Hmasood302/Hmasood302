@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1400&pause=2500&color=00F0FF&background=0A1F44&center=true&vCenter=true&width=900&height=60&lines=ABOUT+ME" alt="About Me" />
 
-I started at Transcure as an IT intern and now handle both IT support and SOC analyst work. I'm interested in where those two worlds meet: keeping people productive while spotting threats early.
+I started at Transcure in June 2025 as an IT intern and now handle both IT support and SOC analyst work. I'm interested in where those two worlds meet: keeping people productive while spotting threats early.
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1400&pause=2500&color=00F0FF&background=0A1F44&center=true&vCenter=true&width=900&height=60&lines=FOCUS+AREAS" alt="Focus Areas" />
 
